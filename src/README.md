@@ -19,7 +19,7 @@ Callers talk to the abstraction. Adapters implement that abstraction against one
 | [`calendar/`](calendar/README.md) | Provider-agnostic calendar | v1 placeholder | [`caldav`](calendar/caldav/README.md), [`google`](calendar/google/README.md) |
 | [`digest/`](digest/README.md) | Newsletter and reading digest | placeholder | [`InShort`](digest/InShort/README.md) |
 | [`crm/`](crm/README.md) | Customer records and activity | v1 placeholder | [`cdb`](crm/cdb/README.md) |
-| [`data/`](data/README.md) | AI, data, and analytics | v1 placeholder | [`dapp`](data/dapp/README.md) |
+| [`data/`](data/README.md) | AI, data, and analytics | v1 placeholder | TBD |
 | [`marketing/`](marketing/README.md) | Content and channel publishing | v1 placeholder | [`cge`](marketing/cge/README.md) |
 | [`tasks/`](tasks/README.md) | Linear-like project management | later placeholder | TBD |
 | [`docs/`](docs/README.md) | Notion-like documentation | later placeholder | TBD |
@@ -33,7 +33,7 @@ Callers talk to the abstraction. Adapters implement that abstraction against one
 
 ## Boundaries
 
-- CDB, DAPP, InShort, and CGE stay in their own repos. AI Biz consumes them through adapters.
+- CDB, InShort, and CGE stay in their own repos. AI Biz consumes them through adapters.
 - Mail and Calendar stay provider-agnostic. Open standards come first: IMAP, SMTP, CalDAV, iCalendar, OpenAPI, and MCP.
 - Vendor APIs are adapters.
 - This tree is placeholders only. Implementation has not started.
