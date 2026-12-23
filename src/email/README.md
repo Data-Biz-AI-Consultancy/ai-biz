@@ -1,0 +1,29 @@
+# Email
+
+Provider-agnostic email client. Unified inbox. The Email abstraction is the product model. Callers do not care whether a mailbox is Gmail, Proton, or another IMAP provider.
+
+**Status:** v1 placeholder. Implementation has not started.
+
+Macro inspiration: [Macro Mail](https://docs.macro.com/product/email), a multi-account inbox that can turn a thread into a task, a CRM update, or shared context.
+
+## Surfaces
+
+- HTTP/OpenAPI
+- MCP
+
+Both surfaces talk to this abstraction.
+
+## Adapters
+
+Default integration is IMAP/SMTP. Vendor APIs are adapters for operations the open standard cannot cover.
+
+| Adapter | Role |
+| --- | --- |
+| [`imap/`](imap/README.md) | Default IMAP/SMTP adapter |
+| [`gmail/`](gmail/README.md) | First personal adapter. IMAP/SMTP, with the Gmail API only where IMAP cannot cover a needed operation |
+| [`proton/`](proton/README.md) | First personal adapter. Proton Mail Bridge IMAP/SMTP. Placement on Hetzner is [OD-10](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) |
+
+## Out of scope here
+
+- Binding the product identity to Gmail or Proton
+- Storing production mailbox secrets in this repository
