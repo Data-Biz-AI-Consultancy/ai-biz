@@ -8,13 +8,13 @@ AI-first workspace product for [Data Biz](https://github.com/Data-Biz-AI-Consult
 
 AI Biz is a greenfield workspace inspired by [Macro](https://macro.com/). Macro unifies email, calendar, messages, tasks, docs, CRM, and agents in one workspace. AI Biz keeps that unified-workspace shape, and adds a stricter rule: **abstractions are the highest-level concepts**. Each abstraction lives in its own folder. Adapters sit behind that abstraction. The product surface, MCP, and HTTP/OpenAPI talk to the abstraction.
 
-Whatever stays in [Regia](https://github.com/Data-Biz-AI-Consultancy/Regia) is private/proprietary to Data Biz. Whatever others can reuse lives in this repository for public use. AI Biz stays private until a LICENSE is added ([OD-3](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)). Private operator runtime stays in Regia. CGE lives under [Marketing](src/marketing/cge/README.md).
+Whatever stays in [Regia](https://github.com/Data-Biz-AI-Consultancy/Regia) is private/proprietary to Data Biz. Operator JSON, personas, brand prompts, CRM lead prompts, and almost all non-markdown stay in Regia. Reusable public product documentation lives here as markdown. AI Biz stays private until a LICENSE is added ([OD-3](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)). The public CGE product surface lives under [Marketing](src/marketing/cge/README.md). Private CGE runtime stays in Regia.
 
 Examples: [`src/email/gmail`](src/email/gmail/README.md), [`src/digest/InShort`](src/digest/InShort/README.md).
 
 ## Status
 
-The repository holds markdown placeholders for most of the source tree. CGE source lives under [`src/marketing/cge/`](src/marketing/cge/README.md). Reusable lead and CRM prompt templates live under [`src/crm/prompts/`](src/crm/prompts/README.md). HTTP/OpenAPI and MCP implementation has not started.
+The repository holds markdown product documentation and placeholders. The public CGE product surface lives under [`src/marketing/cge/`](src/marketing/cge/README.md). HTTP/OpenAPI and MCP implementation has not started.
 
 A LICENSE is still required before any visibility change. The default OSS license is [OD-3](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md).
 
@@ -25,9 +25,9 @@ src/
   email/          # Email abstraction; gmail and proton sit behind it
   calendar/
   digest/         # Digest abstraction; InShort sits behind it
-  crm/            # CDB adapter; lead prompts live here
+  crm/            # CDB adapter
   data/
-  marketing/      # CGE lives here; HTTP/MCP surfaces have not started
+  marketing/      # Public CGE product surface; HTTP/MCP surfaces have not started
   tasks/
   docs/
   messages/
@@ -40,6 +40,7 @@ Start at [`src/README.md`](src/README.md).
 ## Decisions
 
 - [ADR 0008](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0008-ai-biz-workspace-product.md): AI Biz is an AI-first workspace product
+- [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md): public CGE product surface is AI Biz Marketing; private runtime stays in Regia
 - [RFC 0002](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0002-ai-biz-workspace.md): proposal and component map
 - [CI/CD contract](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/ci-cd-contract.md): products publish GHCR images and leave host deploy to Regia or Den
 

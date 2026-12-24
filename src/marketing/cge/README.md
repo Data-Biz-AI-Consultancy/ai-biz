@@ -1,8 +1,8 @@
 # CGE
 
-CGE is the Marketing middle layer. Canonical source lives here in AI Biz, not in Regia. See [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md).
+CGE is the Marketing middle layer. AI Biz Marketing owns the public product surface. Private CGE runtime stays in [Regia](https://github.com/Data-Biz-AI-Consultancy/Regia). See [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md).
 
-**Status:** source material has landed. HTTP/OpenAPI and MCP surfaces have not started. Until those surfaces exist, Regia n8n may still execute these workflows as a temporary operator runtime.
+**Status:** markdown product documentation. HTTP/OpenAPI and MCP surfaces have not started. Until those surfaces exist, Regia n8n remains the CGE runtime.
 
 This adapter sits behind the [Marketing](../README.md) abstraction. CGE may publish through Buffer today or other channels later. Buffer is a CGE channel adapter, not the Marketing product model.
 
@@ -13,17 +13,17 @@ Callers talk to Marketing. They do not talk to Buffer as the product model.
 ```text
 cge/
   README.md
-  workflows/     n8n JSON still executed by the temporary Regia runtime
-  prompts/       content strategy, USP, and Substack structure
-  agents/giusy.md
 ```
 
-| Path | Role |
+This directory is public product documentation. Operator files stay in Regia:
+
+| Private Regia path | Role |
 | --- | --- |
-| [`workflows/`](workflows/) | LinkedIn scheduler/publisher, dual-track LinkedIn drafts, Substack generation, and the weekly content-marketing summary |
-| [`prompts/`](prompts/) | Marketing prompts used by Giusy and the content-marketing summary job |
-| [`agents/giusy.md`](agents/giusy.md) | Giusy persona. Kowalski and Bella stay in Regia |
+| `src/job_orchestration/n8n/workflows/ai_retrieval/` | LinkedIn scheduler/publisher, dual-track LinkedIn drafts, and Substack generation |
+| `src/job_orchestration/n8n/workflows/ai_summary/ai_summary_content_marketing.json` | Weekly content-marketing summary |
+| `src/job_orchestration/n8n/workflows/prompts/` | Content strategy, USP, and Substack structure |
+| `src/job_orchestration/n8n/agents/giusy.md` | Giusy persona. Kowalski and Bella also stay in Regia |
 
-## Temporary runtime
+## Runtime
 
-Regia n8n Code nodes still read `/etc/n8n/workflows/prompts/...` and `/etc/n8n/agents/giusy.md`. CI currently builds only the Regia repo, so the image and compose stack still consume a clearly marked transitional copy under Regia `src/job_orchestration/n8n/`. Edit CGE here first, then refresh that transitional copy until AI Biz exposes CGE over HTTP or MCP.
+Regia n8n Code nodes read `/etc/n8n/workflows/prompts/...` and `/etc/n8n/agents/giusy.md`. Those container paths stay populated from the private Regia tree. Do not copy Giusy, brand prompts, or workflow JSON into this repository.
