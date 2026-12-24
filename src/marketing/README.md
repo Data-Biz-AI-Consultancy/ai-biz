@@ -2,9 +2,11 @@
 
 Content and channel publishing. The Marketing abstraction is the product model. Callers do not care whether a post goes through Buffer or another channel.
 
-**Status:** v1 placeholder. Implementation has not started.
+**Status:** CGE source lives in this tree. HTTP/OpenAPI and MCP implementation has not started.
 
-CGE is the middle layer. Channel adapters sit behind CGE. CGE stays inside Regia. See [ADR 0006](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0006-nexus-operator-monolith.md).
+CGE is the middle layer and lives in AI Biz Marketing, not in Regia. Channel adapters sit behind CGE. Buffer stays a channel adapter behind CGE. See [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md).
+
+Until AI Biz exposes CGE over HTTP or MCP, Regia n8n may still execute the CGE workflows as a temporary operator runtime.
 
 ## Surfaces
 
@@ -17,6 +19,4 @@ Both surfaces talk to this abstraction.
 
 | Adapter | Role |
 | --- | --- |
-| [`cge/`](cge/README.md) | First adapter. CGE as the marketing middle layer. Buffer is the first channel behind CGE |
-
-AI Biz is the operator surface. It does not absorb CGE or Buffer.
+| [`cge/`](cge/README.md) | CGE middle layer. Workflows, marketing prompts, and the Giusy persona live here. Buffer is the first channel behind CGE |
