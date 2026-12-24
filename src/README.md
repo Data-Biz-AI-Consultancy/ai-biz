@@ -1,5 +1,9 @@
 # Source tree
 
+This `src/` tree is the reusable/public product surface for AI Biz. Whatever stays in [Regia](https://github.com/Data-Biz-AI-Consultancy/Regia) is private/proprietary to Data Biz. Operator JSON, personas, brand prompts, CRM lead prompts, and almost all non-markdown stay in Regia. Reusable public product documentation lives here as markdown. This repository stays private until a LICENSE is added ([OD-3](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)).
+
+The public CGE product surface lives under [Marketing](marketing/cge/README.md). Private CGE runtime stays in Regia. Until AI Biz exposes CGE over HTTP or MCP, Regia n8n remains the CGE runtime.
+
 Abstractions are the highest-level folders under `src/`. Each abstraction owns one domain concept. Named tools, vendors, and satellite products live in nested adapter folders.
 
 ```text
@@ -20,7 +24,7 @@ Callers talk to the abstraction. Adapters implement that abstraction against one
 | [`digest/`](digest/README.md) | Newsletter and reading digest | placeholder | [`InShort`](digest/InShort/README.md) |
 | [`crm/`](crm/README.md) | Customer records and activity | v1 placeholder | [`cdb`](crm/cdb/README.md) |
 | [`data/`](data/README.md) | AI, data, and analytics | v1 placeholder | TBD |
-| [`marketing/`](marketing/README.md) | Content and channel publishing | v1 placeholder | [`cge`](marketing/cge/README.md) |
+| [`marketing/`](marketing/README.md) | Content and channel publishing | Public CGE product docs | [`cge`](marketing/cge/README.md) |
 | [`tasks/`](tasks/README.md) | Linear-like project management | later placeholder | TBD |
 | [`docs/`](docs/README.md) | Notion-like documentation | later placeholder | TBD |
 | [`messages/`](messages/README.md) | Direct messages | parked placeholder | TBD |
@@ -33,7 +37,8 @@ Callers talk to the abstraction. Adapters implement that abstraction against one
 
 ## Boundaries
 
-- CDB, InShort, and CGE stay in their own repos. AI Biz consumes them through adapters.
+- CDB and InShort stay in their own repos. AI Biz consumes them through adapters.
+- The public CGE product surface lives under Marketing. Private CGE runtime stays in Regia.
 - Mail and Calendar stay provider-agnostic. Open standards come first: IMAP, SMTP, CalDAV, iCalendar, OpenAPI, and MCP.
 - Vendor APIs are adapters.
-- This tree is placeholders only. Implementation has not started.
+- Other blocks in this tree are still placeholders. CGE product docs have landed; the Marketing HTTP/MCP surfaces have not started.
