@@ -35,6 +35,8 @@ Callers talk to the abstraction. Adapters implement that abstraction against one
 
 [Macro](https://macro.com/) is the product inspiration: one workspace for email, calendar, messages, tasks, docs, CRM, and agents, with shared context. AI Biz does not fork Macro. It keeps the workspace map and puts every named tool behind an abstraction.
 
+[Nextcloud All-in-One](https://github.com/nextcloud/all-in-one#architecture-overview) is a packaging blueprint: a control plane, a core stack that comes up together, optional built-in services, and community add-ons behind one domain. AI Biz studies that suite shape. CDB, DAPP, and InShort stay satellite products consumed through adapters. The distinctive bet is to make an integrated service suite AI-native, with HTTP/OpenAPI and MCP on every block.
+
 ## Boundaries
 
 - CDB and InShort stay in their own repos. AI Biz consumes them through adapters.
