@@ -8,6 +8,8 @@ AI-first workspace product for [Data Biz](https://github.com/Data-Biz-AI-Consult
 
 AI Biz is a greenfield workspace inspired by [Macro](https://macro.com/). Macro unifies email, calendar, messages, tasks, docs, CRM, and agents in one workspace. AI Biz keeps that unified-workspace shape, and adds a stricter rule: **abstractions are the highest-level concepts**. Each abstraction lives in its own folder. Adapters sit behind that abstraction. The product surface, MCP, and HTTP/OpenAPI talk to the abstraction.
 
+[Nextcloud All-in-One](https://github.com/nextcloud/all-in-one#architecture-overview) is a packaging blueprint worth studying: a control plane, a core stack, optional services, and community add-ons behind one domain. AI Biz studies that integrated-suite shape. The distinctive bet is to make that suite AI-native. See the codice note in [target architecture](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/target-architecture.md).
+
 Whatever stays in [Regia](https://github.com/Data-Biz-AI-Consultancy/Regia) is private/proprietary to Data Biz. Operator JSON, personas, brand prompts, CRM lead prompts, and almost all non-markdown stay in Regia. Reusable public product documentation lives here as markdown. AI Biz stays private until a LICENSE is added ([OD-3](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)). The public CGE product surface lives under [Marketing](src/marketing/cge/README.md). Private CGE runtime stays in Regia.
 
 Examples: [`src/email/gmail`](src/email/gmail/README.md), [`src/digest/InShort`](src/digest/InShort/README.md).
