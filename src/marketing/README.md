@@ -1,22 +1,25 @@
 # Marketing
 
-Content and channel publishing. The Marketing abstraction is the product model. Callers do not care whether a post goes through Buffer or another channel.
+Marketing for the working day. This group holds Newsletters and Content.
 
-**Status:** public CGE product documentation lives in this tree. HTTP/OpenAPI and MCP implementation has not started.
+**Status:** Content has public CGE product documentation and waits in LATER for HTTP/OpenAPI and MCP. Newsletters are NEXT. Implementation has not started.
 
-CGE is the middle layer. AI Biz Marketing owns the public CGE product surface. Private CGE runtime stays in Regia. Channel adapters sit behind CGE. Buffer stays a channel adapter behind CGE. See [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md).
+Callers talk to the abstraction. They do not talk to InShort, CGE, or Buffer as the product model.
 
-Until AI Biz exposes CGE over HTTP or MCP, Regia n8n remains the CGE runtime.
+## Blocks
+
+| Folder | Abstraction | Status |
+| --- | --- | --- |
+| [`newsletters/`](newsletters/README.md) | Market newsletters and reading | NEXT. InShort is the first adapter |
+| Content | Content marketing and channel publishing | LATER. Public CGE product docs. [`cge/`](cge/README.md) is the middle layer |
+
+CGE is a simple layer behind Content. Buffer stays a channel adapter behind CGE. See [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md).
+
+Until AI Biz exposes CGE over HTTP or MCP, the private n8n runtime remains the CGE runtime.
 
 ## Surfaces
 
 - HTTP/OpenAPI
 - MCP
 
-Both surfaces talk to this abstraction.
-
-## Adapters
-
-| Adapter | Role |
-| --- | --- |
-| [`cge/`](cge/README.md) | Public CGE product surface. Workflow JSON, marketing prompts, and the Giusy persona stay in Regia. Buffer is the first channel behind CGE |
+Both surfaces talk to the abstraction.

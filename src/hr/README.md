@@ -2,7 +2,7 @@
 
 HR records and operations. The HR abstraction is the product model.
 
-**Status:** later placeholder. Design is still TBD.
+**Status:** LATER placeholder. Design is still TBD.
 
 ## Surfaces
 

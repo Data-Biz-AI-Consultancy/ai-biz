@@ -1,6 +1,6 @@
 # AI Biz docs site
 
-Docusaurus 3 site for [AI Biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz). AI Biz is an AI-native workspace for a human operator. Agents help.
+Docusaurus 3 site for [AI Biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz). AI Biz is the AI-native aggregator for the business day. A human operator first. Agents help.
 
 Published at [https://data-biz-ai-consultancy.github.io/ai-biz/](https://data-biz-ai-consultancy.github.io/ai-biz/).
 

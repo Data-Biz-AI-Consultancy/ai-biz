@@ -1,17 +1,22 @@
-# Email
+# Mail client
 
-Provider-agnostic email client. Unified inbox. The Email abstraction is the product model. Callers do not care whether a mailbox is Gmail, Proton, or another IMAP provider.
+Provider-agnostic email client. Unified inbox. The Mail client abstraction is the product model. Callers do not care whether a mailbox is Gmail, Proton, or another IMAP provider.
 
-**Status:** v1 placeholder. Implementation has not started.
+**Status:** LATER placeholder. Implementation has not started. Mail client sits in [Comms](../README.md).
 
 Macro inspiration: [Macro Mail](https://docs.macro.com/product/email), a multi-account inbox that can turn a thread into a task, a CRM update, or shared context.
+
+## Studies
+
+[OpenWren](https://github.com/VinceGHER/openwren) is the UI study for this client. [Godwit](https://github.com/godwit-email/godwit) is the AI-native study: assistant features, local masking, and MCP for other agents. Callers still talk to the Mail client abstraction.
 
 ## Surfaces
 
 - HTTP/OpenAPI
 - MCP
+- Operator UI
 
-Both surfaces talk to this abstraction.
+Both API surfaces talk to this abstraction. Comms requires an operator UI.
 
 ## Adapters
 

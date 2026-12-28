@@ -1,12 +1,12 @@
 ---
-title: Data
+title: Data & Analytics
 ---
 
-# Data
+# Data & Analytics
 
 AI, data, and analytics. The data abstraction is the product model. Callers talk to this abstraction.
 
-**Status:** v1 planned. Implementation has not started.
+**Status:** LATER planned. Implementation has not started. Data & Analytics is its own category.
 
 ## Surfaces
 
@@ -17,7 +17,7 @@ Both surfaces talk to this abstraction. AI Biz supplies the MCP facade over DAPP
 
 ## Adapters
 
-Adapter inventory beyond DAPP stays later work. The locked v1 path calls DAPP HTTP: `/run/*`, `/lake`, and `/memory/*`. DAPP stays on Den. [OD-4](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) stays open.
+Adapter inventory beyond DAPP stays later work. The locked v1 path calls DAPP HTTP: `/run/*`, `/lake`, and `/memory/*`. DAPP stays a satellite product. [OD-4](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) stays open.
 
 Keep codice architecture ontology distinct from planned DAPP data-plane ontology.
 

@@ -6,7 +6,7 @@ title: Finance
 
 Finance records and operations. The Finance abstraction is the product model. Callers do not care which finance tool sits behind it.
 
-**Status:** later planned. Implementation waits until the owner asks.
+**Status:** LATER planned. Implementation waits until the owner asks.
 
 ## Surfaces
 
