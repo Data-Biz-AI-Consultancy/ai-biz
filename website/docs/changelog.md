@@ -7,10 +7,10 @@ title: Changelog
 
 This changelog looks back. The [roadmap](./roadmap.md) looks forward.
 
-## Unreleased
+## 2026-12-28
 
-- Product docs site with PRD, ICP, USP, roadmap, architecture, and abstraction pages
-- GitHub Pages hosting for the Docusaurus build
+- Published the product docs site with PRD, ICP, USP, roadmap, architecture, and abstraction pages
+- Hosted the Docusaurus build on GitHub Pages
 
 ## 2026-12-26
 

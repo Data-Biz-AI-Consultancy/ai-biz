@@ -16,15 +16,11 @@ What you can use today is shipped. Planned work is labeled NOW, NEXT, or LATER. 
 - Source-tree markdown for abstractions and first adapters
 - Public CGE product documentation under Marketing
 - Nextcloud All-in-One recorded as a packaging study
-- This public docs site: [PRD](./prd.md), ICP, USP, and this roadmap
+- This public docs site: [PRD](./prd.md), ICP, USP, and this roadmap, published at [https://data-biz-ai-consultancy.github.io/ai-biz/](https://data-biz-ai-consultancy.github.io/ai-biz/)
 
 ## NOW
 
-These items are the current docs pass. They become shipped when the docs site is live on GitHub Pages.
-
-- Product requirements, ICP, and USP for the human operator
-- NOW / NEXT / LATER roadmap
-- Docusaurus site published at [https://data-biz-ai-consultancy.github.io/ai-biz/](https://data-biz-ai-consultancy.github.io/ai-biz/)
+No planned item is in active implementation. The current product is the shipped docs site and source-tree markdown. Runtime implementation has not started.
 
 ## NEXT
 
