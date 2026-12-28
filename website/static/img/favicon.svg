@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AI Biz">
+  <title>AI Biz</title>
+  <rect width="64" height="64" fill="#1b2430"/>
+  <rect x="8" y="8" width="48" height="48" fill="none" stroke="#d7c4a3" stroke-width="2"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#f4efe6">AB</text>
+</svg>
