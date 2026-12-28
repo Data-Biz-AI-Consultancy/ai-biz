@@ -6,7 +6,7 @@ title: HR
 
 HR records and operations. The HR abstraction is the product model.
 
-**Status:** later planned. Design is still TBD.
+**Status:** LATER planned. Design is still TBD.
 
 ## Surfaces
 

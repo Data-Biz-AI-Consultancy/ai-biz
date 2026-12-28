@@ -6,7 +6,7 @@ import Heading from '@theme/Heading';
 import styles from './index.module.css';
 
 const ONE_LINER =
-  'An AI-native workspace for a human operator. Agents help.';
+  'The AI-native aggregator for the business day. A human operator first. Agents help.';
 
 const GITHUB = 'https://github.com/Data-Biz-AI-Consultancy/ai-biz';
 
@@ -17,18 +17,33 @@ type Card = {
   to: string;
 };
 
-const V1: Card[] = [
+const NEXT: Card[] = [
   {
-    title: 'Mail',
+    title: 'Newsletters',
     status: 'Planned',
-    body: 'Provider-agnostic inbox. IMAP/SMTP first. Gmail and Proton Bridge are the first personal adapters.',
+    body: 'Market newsletters and reading. InShort is the first adapter.',
+    to: '/docs/abstractions/newsletters',
+  },
+];
+
+const LATER: Card[] = [
+  {
+    title: 'Mail client',
+    status: 'Planned',
+    body: 'Provider-agnostic inbox. IMAP/SMTP first. OpenWren is the UI study. Godwit is the AI-native study.',
     to: '/docs/abstractions/email',
   },
   {
-    title: 'Calendar',
+    title: 'Calendar client',
     status: 'Planned',
-    body: 'Provider-agnostic calendar. CalDAV and iCalendar first. Google Calendar is the first adapter.',
+    body: 'Provider-agnostic calendar. CalDAV and iCalendar first. DayOtter is the calendar-client inspiration.',
     to: '/docs/abstractions/calendar',
+  },
+  {
+    title: 'Messages client',
+    status: 'Planned',
+    body: 'DMs and channels in Comms. WhatsApp, Telegram, Slack, and similar networks stay adapters.',
+    to: '/docs/abstractions/messages',
   },
   {
     title: 'CRM',
@@ -43,7 +58,7 @@ const V1: Card[] = [
     to: '/docs/abstractions/marketing',
   },
   {
-    title: 'Data',
+    title: 'Data & Analytics',
     status: 'Planned',
     body: 'AI, data, and analytics through DAPP HTTP. AI Biz supplies the MCP facade.',
     to: '/docs/abstractions/data',
@@ -70,13 +85,13 @@ function FeatureCard({card}: {card: Card}) {
 
 export default function Home(): ReactNode {
   return (
-    <Layout title="AI-native workspace" description={ONE_LINER}>
+    <Layout title="AI-native aggregator" description={ONE_LINER}>
       <header className="aibiz-hero">
         <div className="container">
           <div className="aibiz-hero__kicker">AI Biz</div>
           <Heading as="h1">{ONE_LINER}</Heading>
           <p>
-            Mail, calendar, CRM, marketing, and data in one workspace. Callers
+            Comms, Tasks & Project Management, Marketing, CRM, and Data & Analytics in one place. Callers
             talk to domain abstractions. Named tools sit behind those
             abstractions as adapters.
           </p>
@@ -97,13 +112,27 @@ export default function Home(): ReactNode {
       </header>
       <main className="aibiz-section">
         <div className="container">
-          <Heading as="h2">v1 workspace</Heading>
+          <Heading as="h2">NEXT</Heading>
           <p className={styles.lead}>
             Product docs are live. Runtime implementation has not started.
-            Every v1 block is planned.
+            Newsletters through InShort are the next planned ship.
           </p>
           <div className="aibiz-grid">
-            {V1.map((card) => (
+            {NEXT.map((card) => (
+              <FeatureCard key={card.title} card={card} />
+            ))}
+          </div>
+        </div>
+      </main>
+      <main className="aibiz-section">
+        <div className="container">
+          <Heading as="h2">LATER</Heading>
+          <p className={styles.lead}>
+            Mail client, Calendar client, Messages client, CRM, Marketing Content, and Data & Analytics wait
+            in LATER.
+          </p>
+          <div className="aibiz-grid">
+            {LATER.map((card) => (
               <FeatureCard key={card.title} card={card} />
             ))}
           </div>

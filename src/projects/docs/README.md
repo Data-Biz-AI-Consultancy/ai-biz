@@ -1,0 +1,24 @@
+# Docs
+
+Notion-like documentation. The Docs abstraction is the product model.
+
+**Status:** LATER placeholder. Implementation waits until the owner asks.
+
+Docs sits in [Tasks & Project Management](../README.md).
+
+Macro inspiration: [Macro Docs](https://docs.macro.com/product/docs). Markdown-native documents with mentions of other workspace objects.
+
+## References
+
+[Baalda](https://github.com/naveedharri/baalda) is the Notion-alternative reference. [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) and [AFFiNE](https://github.com/toeverything/AFFiNE) stay as further references. Callers still talk to the Docs abstraction.
+
+Docs are part of the AI Biz aggregator. Notion, Confluence, and similar tools sit behind this abstraction when adapters land.
+
+## Surfaces
+
+- HTTP/OpenAPI
+- MCP
+
+## Adapters
+
+Adapter inventory is later work. Named tools stay in nested folders behind this abstraction. Notion and Confluence are later adapter candidates.

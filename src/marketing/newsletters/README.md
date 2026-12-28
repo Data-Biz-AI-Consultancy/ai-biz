@@ -1,10 +1,10 @@
-# Digest
+# Newsletters
 
-Newsletter and reading digest. The Digest abstraction is the product model. Callers do not care which ingest product fills the digest.
+Market newsletters and reading. The Newsletters abstraction is the product model. Callers do not care which ingest product fills the reading list.
 
-**Status:** placeholder. Implementation has not started.
+**Status:** NEXT placeholder. Implementation has not started.
 
-This abstraction is a source-tree placeholder. Codice still lists the accepted AI Biz map without Digest. Update codice before treating Digest as a locked architecture decision.
+Newsletters sit under Marketing so the operator can read news in the market. InShort stays a satellite product.
 
 ## Surfaces
 

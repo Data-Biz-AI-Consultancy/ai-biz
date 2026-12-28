@@ -4,7 +4,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'AI Biz',
-  tagline: 'An AI-native workspace for a human operator. Agents help.',
+  tagline: 'The AI-native aggregator for the business day. A human operator first. Agents help.',
   favicon: 'img/favicon.svg',
 
   future: {
@@ -93,10 +93,12 @@ const config: Config = {
         {
           title: 'Workspace',
           items: [
-            {label: 'Mail', to: '/docs/abstractions/email'},
-            {label: 'Calendar', to: '/docs/abstractions/calendar'},
+            {label: 'Mail client', to: '/docs/abstractions/email'},
+            {label: 'Calendar client', to: '/docs/abstractions/calendar'},
+            {label: 'Messages client', to: '/docs/abstractions/messages'},
+            {label: 'Newsletters', to: '/docs/abstractions/newsletters'},
             {label: 'CRM', to: '/docs/abstractions/crm'},
-            {label: 'Data', to: '/docs/abstractions/data'},
+            {label: 'Data & Analytics', to: '/docs/abstractions/data'},
             {label: 'Marketing', to: '/docs/abstractions/marketing'},
           ],
         },

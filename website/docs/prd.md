@@ -5,13 +5,13 @@ title: PRD
 
 # AI Biz Product Requirements Document
 
-**Version:** 0.1  
-**Status:** Product docs locked to current architecture. Runtime implementation has not started.  
+**Version:** 0.2  
+**Status:** Product docs locked to the grouped workspace map. Runtime implementation has not started.  
 **Last updated:** 2026-12-28
 
-Org architecture: [codice](https://github.com/Data-Biz-AI-Consultancy/codice). Product decision: [ADR 0008](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0008-ai-biz-workspace-product.md). Proposal: [RFC 0002](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0002-ai-biz-workspace.md). CGE split: [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md).
+Org architecture: [codice](https://github.com/Data-Biz-AI-Consultancy/codice). Product decision: [ADR 0008](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0008-ai-biz-workspace-product.md). Structure: [ADR 0012](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0012-ai-biz-product-structure.md). USP: [ADR 0013](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0013-ai-biz-aggregator-usp.md). Proposal: [RFC 0002](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0002-ai-biz-workspace.md), [RFC 0003](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0003-ai-biz-product-structure.md), and [RFC 0004](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0004-ai-biz-aggregator-usp.md). CGE split: [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md).
 
-Canonical ICP and USP: [who it is for](./icp.md), [why AI Biz](./usp.md). Delivery order: [roadmap](./roadmap.md).
+Canonical ICP and USP: [who it is for](./icp.md), [why AI Biz](./usp.md). Delivery order: [roadmap](./roadmap.md). Structure: [architecture](./architecture.md).
 
 ## 1. Product overview and vision
 
@@ -19,32 +19,32 @@ Canonical ICP and USP: [who it is for](./icp.md), [why AI Biz](./usp.md). Delive
 
 **AI Biz** is an AI-native workspace Product for Data Biz. Class: Product. Repo: [Data-Biz-AI-Consultancy/ai-biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz).
 
-The product gives a human operator one workspace for mail, calendar, CRM, marketing, and data. AI agents help that operator. Callers talk to domain abstractions. Adapters implement those abstractions against one provider or satellite product.
+The product is the AI-native aggregator for the business day. A human operator first. Agents help. The operator-facing map is Comms, Tasks & Project Management, Marketing, CRM, and Data & Analytics. Callers talk to domain abstractions. Adapters implement those abstractions against one provider or satellite product. See [ADR 0013](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0013-ai-biz-aggregator-usp.md).
 
-AI Biz is a greenfield build inspired by [Macro](https://macro.com/). It does not fork Macro. [Nextcloud All-in-One](https://github.com/nextcloud/all-in-one#architecture-overview) is a packaging study. Locked Data Biz split stays: products publish images, Regia deploys pinned releases, satellites stay in their own repos.
+AI Biz is a greenfield build inspired by [Macro](https://macro.com/). It does not fork Macro. [Nextcloud All-in-One](https://github.com/nextcloud/all-in-one#architecture-overview) is a packaging study. Locked Data Biz split stays: products publish images, the personal instance deploys pinned releases, satellites stay in their own repos.
 
 ### Vision
 
-Give a human operator one AI-native workspace for the business day, with agents that can act across mail, calendar, CRM, marketing, and data through stable abstractions.
+Give a human operator one AI-native aggregator for every business function, with agents that can act across Comms, Tasks & Project Management, Marketing, CRM, and Data & Analytics through stable abstractions.
 
 ### Design principles
 
 1. **Humans first.** The operator is the ICP. Agents are secondary users.
-2. **Abstractions first.** Callers talk to the domain. Named tools are adapters.
+2. **Abstractions first.** Callers talk to the domain. Named tools are adapters. Groups are the operator-facing map.
 3. **Open standards first.** Prefer IMAP, SMTP, CalDAV, iCalendar, OpenAPI, and MCP. Treat vendor APIs as adapters.
-4. **Headless-first.** Every block exposes HTTP/OpenAPI and MCP. A UI is optional.
-5. **Satellites stay satellites.** CDB, DAPP, and InShort keep their own repos.
-6. **Operator files stay in Regia.** Personas, brand prompts, workflow JSON, and almost all non-markdown stay private.
-7. **Publish, do not self-deploy.** The product repo publishes. Regia hosts the personal instance from a pinned `:vX.Y.Z` image.
+4. **Surfaces.** Every block exposes HTTP/OpenAPI and MCP. Comms requires an operator UI. Other groups stay headless-first, with a UI optional.
+5. **Satellites stay satellites.** CDB, DAPP, and InShort keep their own repos. MeetingMinds stays a meeting extension, not a workspace product.
+6. **Operator files stay private.** Personas, brand prompts, workflow JSON, and almost all non-markdown stay private.
+7. **Publish, do not self-deploy.** The product repo publishes. The personal instance runs from a pinned `:vX.Y.Z` image.
 
 ## 2. Users and personas
 
 ### Persona 1: Data Biz operator *(primary ICP)*
 
 **Who:** The human who runs the personal AI Biz instance on Hetzner.  
-**Pain:** Mail, calendar, CRM, publishing, and data live in separate tools. Agents cannot finish a cross-tool job.  
-**Goal:** Run the day from one workspace and let agents help without vendor lock-in.  
-**Needs:** Unified mail and calendar, CRM kept current from conversations, marketing publish through CGE, data through DAPP, MCP and HTTP for agents.
+**Pain:** Mail, DMs, calendar, CRM, publishing, newsletters, project work, and data live in separate tools. Agents cannot finish a cross-tool job.  
+**Goal:** Run the day from one aggregator and let agents help without vendor lock-in.  
+**Needs:** Unified Comms, CRM kept current from conversations, docs and tasks behind abstractions, marketing through CGE, newsletters through InShort, data and analytics through DAPP, MCP and HTTP for agents.
 
 ### Persona 2: Other human self-hosters *(later ICP)*
 
@@ -60,155 +60,189 @@ Give a human operator one AI-native workspace for the business day, with agents 
 **Goal:** Act for the human across workspace blocks.  
 **Needs:** HTTP/OpenAPI and MCP on every block, talking to the abstraction.
 
-## 3. v1 requirements
+## 3. Product structure
 
-Runtime for every v1 block is planned. Implementation has not started.
+The operator-facing map is:
 
-### 3.1 Mail
+| Group | Blocks | Notes |
+| --- | --- | --- |
+| Comms | Mail client, Calendar client, Messages client | Calendar client covers scheduled meetings as events. Messages client joins Comms |
+| Tasks & Project Management | Docs, Tasks | Notion-like Docs and Linear/JIRA-like Tasks |
+| Marketing | Newsletters, Content | InShort reads market news. CGE is the simple Content layer. Buffer sits behind CGE |
+| CRM | CDB | CDB centralizes client info. Comms-to-Leads stays open |
+| Data & Analytics | DAPP | Own category |
+
+Delivery order: NEXT is Newsletters through InShort. Mail client, Calendar client, CRM, Data, Marketing Content, and the other remaining blocks wait in LATER.
+
+## 4. v1 requirements
+
+These blocks stay on the architecture map. On the roadmap they wait in LATER. Implementation has not started. Newsletters requirements sit in section 8.
+
+### 4.1 Comms: Mail client
 
 **As an operator, I want a provider-agnostic inbox so mail stays one product model across Gmail, Proton, and other IMAP providers.**
 
-- Unified inbox through the Mail abstraction
+- Unified inbox through the Mail client abstraction
 - Default adapter: IMAP/SMTP
 - First personal adapters: Gmail over IMAP/SMTP, with the Gmail API only where IMAP cannot cover a needed operation; Proton Mail Bridge IMAP/SMTP
-- HTTP/OpenAPI and MCP talk to Mail
+- HTTP/OpenAPI and MCP talk to Mail client
 - Proton Bridge placement on Hetzner stays [OD-10](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)
+- Operator UI is required. UI study: [OpenWren](https://github.com/VinceGHER/openwren)
+- AI-native Mail client features study [Godwit](https://github.com/godwit-email/godwit)
 
-See [Mail](./abstractions/email.md).
+See [Mail client](./abstractions/email.md).
 
-### 3.2 Calendar
+### 4.2 Comms: Calendar client
 
-**As an operator, I want a provider-agnostic calendar so events stay one product model.**
+**As an operator, I want a provider-agnostic calendar client so events stay one product model.**
 
-- Calendar abstraction over CalDAV and iCalendar
+- Calendar client abstraction over CalDAV and iCalendar
+- Calendar client covers scheduled meetings as calendar events
 - First adapter: Google Calendar via CalDAV, with the Google Calendar API only where CalDAV cannot cover booking or free-busy
-- HTTP/OpenAPI and MCP talk to Calendar
+- HTTP/OpenAPI and MCP talk to Calendar client
+- Calendar-client inspiration: [DayOtter](https://github.com/Dayotter/dayotter)
+- Operator UI is required
 
-See [Calendar](./abstractions/calendar.md).
+See [Calendar client](./abstractions/calendar.md).
 
-### 3.3 CRM
+### 4.3 CRM
 
-**As an operator, I want people, companies, and activities in one CRM model so mail and conversations can keep records current.**
+**As an operator, I want people, companies, and activities in one CRM model so client info stays centralized.**
 
 - CRM abstraction
 - First adapter: [CDB](https://github.com/Data-Biz-AI-Consultancy/cdb) over OpenAPI
-- Mail can write contacts, companies, and activities into CRM
+- Mail client can write contacts, companies, and activities into CRM
+- Whether Comms writes Leads stays [OD-12](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)
 - CDB stays a satellite product. CDB Hub stays private SaaS
 - HTTP/OpenAPI and MCP talk to CRM
 
 See [CRM](./abstractions/crm.md).
 
-### 3.4 Data
+### 4.4 Data & Analytics
 
 **As an operator, I want AI, data, and analytics through one data abstraction so agents can use DAPP without treating DAPP as the workspace model.**
 
+- Data & Analytics stays its own category
 - Data abstraction talks to DAPP HTTP (`/run/*`, `/lake`, `/memory/*`)
 - DAPP MCP stays retired. AI Biz supplies the MCP facade over DAPP HTTP
-- DAPP stays on Den. Hosted DAPP placement stays [OD-4](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)
+- DAPP stays a satellite product. Hosted DAPP placement stays [OD-4](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)
 - Keep codice architecture ontology distinct from planned DAPP data-plane ontology
 - HTTP/OpenAPI and MCP talk to Data
 
 See [Data](./abstractions/data.md).
 
-### 3.5 Marketing
+### 4.5 Marketing: Content
 
 **As an operator, I want content and channel publishing through Marketing so Buffer is a channel adapter behind CGE, not the product model.**
 
-- Marketing abstraction owns the public CGE product surface
+- Content abstraction owns the public CGE product surface
+- CGE is the simple middle layer
 - Buffer is the first channel adapter behind CGE
-- Private CGE runtime stays in Regia until AI Biz exposes CGE over HTTP or MCP
-- HTTP/OpenAPI and MCP talk to Marketing
+- Private CGE runtime stays private until AI Biz exposes CGE over HTTP or MCP
+- HTTP/OpenAPI and MCP talk to Marketing Content
 
 See [Marketing](./abstractions/marketing.md).
 
-## 4. Surfaces
+## 5. Surfaces
 
 Every block requires:
 
 - HTTP/OpenAPI
 - MCP
 
-A UI is optional. The human operator is the product user. Agents are secondary consumers of the same surfaces. Those surfaces talk to the abstraction.
+Comms requires an operator UI for Mail client, Calendar client, and Messages client. Other groups stay headless-first, with a UI optional. The human operator is the product user. Agents are secondary consumers of the same surfaces. Those surfaces talk to the abstraction. Mail client UI studies OpenWren. Mail client AI-native features study Godwit. Calendar client studies DayOtter.
 
-Primary consumers of the architecture surfaces, as recorded in codice:
+Hermes, coding agents, and n8n attach over HTTP/OpenAPI and MCP. The product ICP remains the human operator.
 
-1. Hermes agents on La Passione
-2. Regia APIs / n8n
-3. Den-hosted local APIs
-
-That consumer order describes how software attaches. The product ICP remains the human operator.
-
-## 5. Adapter rules
+## 6. Adapter rules
 
 ```text
-src/<abstraction>/
+src/<group>/<abstraction>/
   README.md
   <adapter>/
     README.md
 ```
 
-- Abstractions are the highest-level folders under `src/`
+- Groups are the operator-facing folders under `src/`
+- Abstractions live inside those groups
 - Named tools, vendors, and satellite products live in nested adapter folders
 - Callers talk to the abstraction
 - First adapters serve the personal instance
 - Do not store production mailbox, calendar, or host secrets in this repository
 
-## 6. Boundaries
+## 7. Boundaries
 
-- CDB and InShort stay in their own repos
-- Public CGE product surface lives in AI Biz Marketing. Private CGE runtime stays in Regia
-- Mail and Calendar stay provider-agnostic
-- The personal instance is deployed by Regia onto Hetzner from a pinned `:vX.Y.Z` image
+- CDB, InShort, and DAPP stay in their own repos
+- MeetingMinds stays in its own repo. It is at most a Google Meet extension for speech-to-text and text summary
+- Public CGE product surface lives in AI Biz Marketing Content. Private CGE runtime stays private
+- Mail client and Calendar client stay provider-agnostic
+- The personal instance is deployed onto Hetzner from a pinned `:vX.Y.Z` image
 - This repository publishes images. It does not deploy itself
-- Reusable public product documentation lives here. Operator JSON, personas, and brand prompts stay in Regia
+- Reusable public product documentation lives here. Operator JSON, personas, and brand prompts stay private
 
-## 7. Later blocks
+## 8. NEXT and LATER blocks
 
-Same abstraction pattern. Implementation waits until the owner asks.
+Same abstraction pattern.
 
-- **Tasks:** Linear-like project management
-- **Docs:** Notion-like documentation
-- **Messages:** parked. Slack-like is the product shape
+### 8.1 Marketing: Newsletters
+
+**As an operator, I want market newsletters and reading through one Newsletters model so InShort stays an adapter.**
+
+- Newsletters abstraction under Marketing
+- First adapter: [InShort](https://github.com/Data-Biz-AI-Consultancy/InShort)
+- InShort stays a satellite product
+- HTTP/OpenAPI and MCP talk to Newsletters
+
+See [Newsletters](./abstractions/newsletters.md).
+
+**LATER.** Implementation waits until the owner asks.
+
+- **Mail client, Calendar client, CRM, Data & Analytics, Marketing Content**
+- **Docs:** Notion-like, under Tasks & Project Management. Reference: [Baalda](https://github.com/naveedharri/baalda). Further references: [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) and [AFFiNE](https://github.com/toeverything/AFFiNE). Notion, Confluence, and similar tools sit behind the Docs abstraction when adapters land
+- **Tasks:** Linear/JIRA-like, under Tasks & Project Management. Inspiration: [Plane](https://github.com/makeplane/plane) and [Glideship](https://github.com/mickyarun/glideship). Linear, JIRA, and similar tools sit behind the Tasks abstraction when adapters land
+- **Messages client:** DMs and channels under Comms. Adapter inventory stays later, including WhatsApp, Telegram, Slack, and similar networks. Operator UI is required
 - **Finance:** NoCFO REST API and MCP as the first adapter. Field mapping is later work
 - **HR:** still TBD
 
-**Digest** is a source-tree placeholder with InShort as the first adapter. Codice still lists the accepted v1 map without Digest. Keep Digest unlocked until codice records it.
-
-## 8. Non-goals
+## 9. Non-goals
 
 - Forking Macro
-- Absorbing CDB, DAPP, InShort, or CGE runtime into AI Biz or Regia
+- Absorbing CDB, DAPP, InShort, or private CGE runtime into AI Biz
+- Treating MeetingMinds as a Meetings product
 - Binding product identity to Gmail, Proton, Google Calendar, or Buffer
 - Hosting production secrets in this repository
 - Deploying the personal instance from this repository
 - Closing [OD-3](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) in this docs pass
-- Treating Digest as locked v1
+- Treating Docs, Tasks, or Messages client as NEXT runtime
 
-## 9. Success criteria
+## 10. Success criteria
 
 This docs pass succeeds when:
 
-- The PRD, ICP, USP, and roadmap are published on the docs site
-- GitHub Pages serves the Docusaurus build at [https://data-biz-ai-consultancy.github.io/ai-biz/](https://data-biz-ai-consultancy.github.io/ai-biz/)
+- The grouped map is published on the docs site
+- Codice records the map in ADR 0012 and the aggregator USP in ADR 0013
 - Planned runtime work stays labeled planned
 
 The later product succeeds when:
 
-- v1 blocks expose HTTP/OpenAPI and MCP
+- Newsletters through InShort expose HTTP/OpenAPI and MCP
+- Later Mail client, Calendar client, Messages client, CRM, Data, and Marketing Content expose the same surfaces
+- Comms exposes an operator UI
 - First adapters work for the personal instance
 - AI Biz publishes staging and production images
-- Regia can pin and deploy a release
+- The personal instance can pin and deploy a release
 - A LICENSE is added when OD-3 closes
 
-## 10. Open decisions
+## 11. Open decisions
 
 Still open in codice:
 
 - **OD-3:** default OSS license. The repository is already public and still needs a LICENSE
 - **OD-4:** hosted DAPP placement
 - **OD-10:** Proton Mail Bridge placement for the Hetzner instance
+- **OD-12:** whether Comms writes CRM Leads
 
-Later product work: adapter inventory beyond the first personal adapters, NoCFO field mapping, HR design, later CGE channel adapters, and whether Digest joins the locked map.
+Later product work: adapter inventory beyond the first personal adapters, Messages client network inventory, NoCFO field mapping, HR design, and later CGE channel adapters. Closed [OD-13](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md): Messages client joins Comms.
 
 ## Next
 
