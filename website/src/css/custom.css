@@ -1,0 +1,144 @@
+:root {
+  --ifm-color-primary: #1b2430;
+  --ifm-color-primary-dark: #151c26;
+  --ifm-color-primary-darker: #121820;
+  --ifm-color-primary-darkest: #0d1117;
+  --ifm-color-primary-light: #2a3646;
+  --ifm-color-primary-lighter: #364556;
+  --ifm-color-primary-lightest: #4a5a6c;
+  --ifm-background-color: #f7f3ec;
+  --ifm-font-color-base: #1b2430;
+  --ifm-heading-color: #121820;
+  --ifm-navbar-background-color: #f7f3ec;
+  --ifm-footer-background-color: #1b2430;
+  --ifm-code-font-size: 95%;
+  --ifm-global-radius: 4px;
+  --docusaurus-highlighted-code-line-bg: rgba(27, 36, 48, 0.08);
+  --aibiz-ink: #1b2430;
+  --aibiz-paper: #f7f3ec;
+  --aibiz-gold: #8a6a32;
+  --aibiz-card: #fffdf8;
+  --aibiz-border: 1px solid #d9d0c1;
+  --aibiz-planned: #8a4b00;
+  --aibiz-shipped: #0b6b2f;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #d7c4a3;
+  --ifm-color-primary-dark: #cbb48c;
+  --ifm-color-primary-darker: #c0a67a;
+  --ifm-color-primary-darkest: #9d8558;
+  --ifm-color-primary-light: #e2d3b8;
+  --ifm-color-primary-lighter: #eadfcb;
+  --ifm-color-primary-lightest: #f4efe6;
+  --ifm-background-color: #121820;
+  --ifm-font-color-base: #f4efe6;
+  --ifm-heading-color: #fffdf8;
+  --ifm-navbar-background-color: #121820;
+  --ifm-footer-background-color: #0d1117;
+  --docusaurus-highlighted-code-line-bg: rgba(215, 196, 163, 0.16);
+  --aibiz-ink: #f4efe6;
+  --aibiz-paper: #121820;
+  --aibiz-gold: #d7c4a3;
+  --aibiz-card: #1b2430;
+  --aibiz-border: 1px solid #364556;
+  --aibiz-planned: #ffd27a;
+  --aibiz-shipped: #7dffa3;
+}
+
+html,
+body {
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+}
+
+.navbar {
+  border-bottom: var(--aibiz-border);
+  box-shadow: none;
+}
+
+.navbar__title {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.footer {
+  border-top: var(--aibiz-border);
+}
+
+.aibiz-hero {
+  padding: 4.5rem 0 3rem;
+}
+
+.aibiz-hero__kicker {
+  color: var(--aibiz-gold);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.aibiz-hero h1 {
+  max-width: 18ch;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.15;
+}
+
+.aibiz-hero p {
+  max-width: 42rem;
+  font-size: 1.15rem;
+}
+
+.aibiz-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.aibiz-section {
+  padding: 2.5rem 0 3rem;
+}
+
+.aibiz-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.aibiz-card {
+  background: var(--aibiz-card);
+  border: var(--aibiz-border);
+  padding: 1.15rem 1.2rem 1.25rem;
+}
+
+.aibiz-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.aibiz-chip {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--aibiz-planned);
+}
+
+.aibiz-chip--shipped {
+  color: var(--aibiz-shipped);
+}
+
+.aibiz-card p {
+  margin-bottom: 0.75rem;
+}
+
+@media screen and (max-width: 996px) {
+  .aibiz-grid {
+    grid-template-columns: 1fr;
+  }
+}

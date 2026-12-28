@@ -1,6 +1,6 @@
 # Source tree
 
-This `src/` tree is the reusable/public product surface for AI Biz. Whatever stays in [Regia](https://github.com/Data-Biz-AI-Consultancy/Regia) is private/proprietary to Data Biz. Operator JSON, personas, brand prompts, CRM lead prompts, and almost all non-markdown stay in Regia. Reusable public product documentation lives here as markdown. This repository stays private until a LICENSE is added ([OD-3](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)).
+This `src/` tree is the reusable/public product surface for AI Biz. Whatever stays in [Regia](https://github.com/Data-Biz-AI-Consultancy/Regia) is private/proprietary to Data Biz. Operator JSON, personas, brand prompts, CRM lead prompts, and almost all non-markdown stay in Regia. Reusable public product documentation lives here as markdown. Canonical product copy, including the PRD and roadmap, lives on the [docs site](https://data-biz-ai-consultancy.github.io/ai-biz/). The repository is public. A LICENSE is still required ([OD-3](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)).
 
 The public CGE product surface lives under [Marketing](marketing/cge/README.md). Private CGE runtime stays in Regia. Until AI Biz exposes CGE over HTTP or MCP, Regia n8n remains the CGE runtime.
 
