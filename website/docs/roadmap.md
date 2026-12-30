@@ -12,10 +12,11 @@ What you can use today is shipped. Planned work is labeled NOW, NEXT, or LATER. 
 ## Shipped today
 
 - Product repository [ai-biz](https://github.com/Data-Biz-AI-Consultancy/ai-biz), class Product
-- Locked architecture: [ADR 0008](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0008-ai-biz-workspace-product.md), [ADR 0009](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0009-ai-biz-github-slug.md), [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md), [RFC 0002](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0002-ai-biz-workspace.md). This structure pass records [ADR 0012](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0012-ai-biz-product-structure.md) and [RFC 0003](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0003-ai-biz-product-structure.md). The aggregator USP is [ADR 0013](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0013-ai-biz-aggregator-usp.md) and [RFC 0004](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0004-ai-biz-aggregator-usp.md)
+- Locked architecture: [ADR 0008](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0008-ai-biz-workspace-product.md), [ADR 0009](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0009-ai-biz-github-slug.md), [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md), [RFC 0002](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0002-ai-biz-workspace.md). This structure pass records [ADR 0012](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0012-ai-biz-product-structure.md) and [RFC 0003](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0003-ai-biz-product-structure.md). The aggregator USP is [ADR 0013](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0013-ai-biz-aggregator-usp.md) and [RFC 0004](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0004-ai-biz-aggregator-usp.md). The Cloud Drive is [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md) and [RFC 0005](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0005-opencloud-cloud-drive.md)
 - Source-tree markdown for Comms, Tasks & Project Management, Marketing, CRM, Data & Analytics, and first adapters
 - Public CGE product documentation under Marketing Content
 - Nextcloud All-in-One recorded as a packaging study
+- OpenCloud recorded as the Cloud Drive. Document and office editor solutions stay later
 - This public docs site: [PRD](./prd.md), ICP, USP, and this roadmap, published at [https://data-biz-ai-consultancy.github.io/ai-biz/](https://data-biz-ai-consultancy.github.io/ai-biz/)
 
 ## NOW
@@ -40,12 +41,14 @@ These stay planned. They are not live.
 - **Data & Analytics** HTTP/OpenAPI and MCP facade over DAPP HTTP
 - **Marketing Content** HTTP/OpenAPI and MCP over the public CGE product surface, Buffer first
 - **Docs**, Notion-like, under Tasks & Project Management. Reference: Baalda, with AppFlowy and AFFiNE
+- **Document and office editor solution**. Cloud Drive is OpenCloud. See [OD-16](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)
+- **OpenCloud host and deploy** when [OD-15](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) chooses placement
 - **Tasks**, Linear/JIRA-like, under Tasks & Project Management. Inspiration: Plane and Glideship
 - **Finance**, NoCFO first
 - **HR**, still TBD
 - **LICENSE** when [OD-3](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) chooses the license
 - **Personal deploy** from a pinned `:vX.Y.Z` image, after a production release exists
-- Remaining open decisions: [OD-4](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) DAPP placement, [OD-10](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) Proton Bridge placement, [OD-12](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) Comms-to-Leads
+- Remaining open decisions: [OD-4](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) DAPP placement, [OD-10](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) Proton Bridge placement, [OD-12](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) Comms-to-Leads, [OD-15](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) OpenCloud host and deploy, [OD-16](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) document and office editor solution
 - Adapter inventory beyond the first personal adapters
 - Optional human UI on groups outside Comms. Mail client studies OpenWren for the Comms UI and Godwit for AI-native mail
 

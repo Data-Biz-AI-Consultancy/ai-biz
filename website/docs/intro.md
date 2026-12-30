@@ -19,7 +19,7 @@ Hosted suites keep that context in someone else's account. Vendor APIs bind the 
 
 Give the operator one aggregator. Comms, Tasks & Project Management, Marketing, CRM, and Data & Analytics stay distinct groups. Each block has one abstraction. Gmail, Proton, WhatsApp, Telegram, Slack, Google Calendar, Notion, Linear, InShort, CDB, CGE, and DAPP implement those abstractions when adapters land. HTTP/OpenAPI and MCP talk to the abstraction. Comms requires an operator UI. Other groups stay headless-first. Data & Analytics stays its own category.
 
-Macro is the workspace-map inspiration: email, calendar, messages, tasks, docs, CRM, and agents with shared context. AI Biz does not fork Macro. Nextcloud All-in-One is the packaging study: a control plane, a core stack, optional services, and add-ons behind one domain. The distinctive bet is to make that aggregator AI-native.
+Macro is the workspace-map inspiration: email, calendar, messages, tasks, docs, CRM, and agents with shared context. AI Biz does not fork Macro. Nextcloud All-in-One is the packaging study: a control plane, a core stack, optional services, and add-ons behind one domain. The distinctive bet is to make that aggregator AI-native. The Cloud Drive is [OpenCloud](https://github.com/opencloud-eu/opencloud). Document and office editor solutions stay later. See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md).
 
 See [why AI Biz](./usp.md).
 

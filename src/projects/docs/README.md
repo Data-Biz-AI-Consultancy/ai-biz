@@ -14,6 +14,8 @@ Macro inspiration: [Macro Docs](https://docs.macro.com/product/docs). Markdown-n
 
 Docs are part of the AI Biz aggregator. Notion, Confluence, and similar tools sit behind this abstraction when adapters land.
 
+The Cloud Drive is [OpenCloud](https://github.com/opencloud-eu/opencloud). See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md). Document and office editor solutions stay later. Docs implementation stays LATER.
+
 ## Surfaces
 
 - HTTP/OpenAPI

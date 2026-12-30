@@ -7,6 +7,13 @@ title: Changelog
 
 This changelog looks back. The [roadmap](./roadmap.md) looks forward.
 
+## 2026-12-30
+
+- Recorded OpenCloud as the Cloud Drive. See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md)
+- Left document and office editor solutions later
+- Left OpenCloud host and deploy ownership open
+- Kept Nextcloud All-in-One as a packaging study. The AI Biz product map is unchanged. Docs stay LATER
+
 ## 2026-12-28
 
 - Published the product docs site with PRD, ICP, USP, roadmap, architecture, and abstraction pages

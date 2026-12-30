@@ -16,6 +16,8 @@ Docs takes [Baalda](https://github.com/naveedharri/baalda) as the Notion-alterna
 
 Docs are part of the AI Biz aggregator. Notion, Confluence, and similar tools sit behind this abstraction when adapters land.
 
+The Cloud Drive is [OpenCloud](https://github.com/opencloud-eu/opencloud). Document and office editor solutions stay later. See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md). Docs implementation stays LATER.
+
 ## Surfaces
 
 - HTTP/OpenAPI
