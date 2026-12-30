@@ -6,7 +6,7 @@ Market newsletters and reading. The Newsletters abstraction is the product model
 
 Newsletters sit under Marketing so the operator can read news in the market. InShort stays a satellite product.
 
-[Horizon](https://github.com/Thysrael/Horizon) is the InShort product-direction study. Implementation base stays open in [OD-17](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). Callers still talk to Newsletters.
+[Horizon](https://github.com/Thysrael/Horizon) is an InShort reference. Later borrowing stays open in [OD-17](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). Callers still talk to Newsletters.
 
 ## Surfaces
 
