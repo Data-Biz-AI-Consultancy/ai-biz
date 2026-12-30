@@ -192,7 +192,7 @@ Same abstraction pattern.
 - First adapter: [InShort](https://github.com/Data-Biz-AI-Consultancy/InShort)
 - InShort stays a satellite product
 - HTTP/OpenAPI and MCP talk to Newsletters
-- [Horizon](https://github.com/Thysrael/Horizon) is the InShort product-direction study. Implementation base stays [OD-17](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)
+- [Horizon](https://github.com/Thysrael/Horizon) is an InShort reference. Later borrowing stays [OD-17](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)
 
 See [Newsletters](./abstractions/newsletters.md).
 
