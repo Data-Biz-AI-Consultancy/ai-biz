@@ -192,6 +192,7 @@ Same abstraction pattern.
 - First adapter: [InShort](https://github.com/Data-Biz-AI-Consultancy/InShort)
 - InShort stays a satellite product
 - HTTP/OpenAPI and MCP talk to Newsletters
+- [Horizon](https://github.com/Thysrael/Horizon) is the InShort product-direction study. Implementation base stays [OD-17](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)
 
 See [Newsletters](./abstractions/newsletters.md).
 
@@ -241,6 +242,7 @@ Still open in codice:
 - **OD-4:** hosted DAPP placement
 - **OD-10:** Proton Mail Bridge placement for the Hetzner instance
 - **OD-12:** whether Comms writes CRM Leads
+- **OD-17:** later InShort use of Horizon. Horizon is a reference
 
 Later product work: adapter inventory beyond the first personal adapters, Messages client network inventory, NoCFO field mapping, HR design, and later CGE channel adapters. Closed [OD-13](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md): Messages client joins Comms.
 
