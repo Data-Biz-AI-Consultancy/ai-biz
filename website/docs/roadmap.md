@@ -43,12 +43,12 @@ These stay planned. They are not live.
 - **Docs**, Notion-like, under Tasks & Project Management. Reference: Baalda, with AppFlowy and AFFiNE
 - **Document and office editor solution**. Cloud Drive is OpenCloud. See [OD-16](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)
 - **OpenCloud host and deploy** when [OD-15](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) chooses placement
-- **Tasks**, Linear/JIRA-like, under Tasks & Project Management. Inspiration: Plane and Glideship
+- **Tasks**, Linear/JIRA-like, under Tasks & Project Management. Linear API ticket pull is the proposed first adapter. Inspiration: Plane and Glideship. Later Plane borrowing stays [OD-18](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)
 - **Finance**, NoCFO first
 - **HR**, still TBD
 - **LICENSE** when [OD-3](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) chooses the license
 - **Personal deploy** from a pinned `:vX.Y.Z` image, after a production release exists
-- Remaining open decisions: [OD-4](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) DAPP placement, [OD-10](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) Proton Bridge placement, [OD-12](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) Comms-to-Leads, [OD-15](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) OpenCloud host and deploy, [OD-16](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) document and office editor solution
+- Remaining open decisions: [OD-4](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) DAPP placement, [OD-10](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) Proton Bridge placement, [OD-12](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) Comms-to-Leads, [OD-15](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) OpenCloud host and deploy, [OD-16](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) document and office editor solution, [OD-17](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) later InShort use of Horizon, [OD-18](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md) later Tasks use of Plane
 - Adapter inventory beyond the first personal adapters
 - Optional human UI on groups outside Comms. Mail client studies OpenWren for the Comms UI and Godwit for AI-native mail
 

@@ -65,7 +65,7 @@ NEXT is [Newsletters](./abstractions/newsletters.md) through InShort. Mail clien
 
 ## Tasks inspiration
 
-[Plane](https://github.com/makeplane/plane) and [Glideship](https://github.com/mickyarun/glideship) inspire Tasks & Project Management. Linear, JIRA, and similar tools sit behind the Tasks abstraction when adapters land. Callers still talk to the Tasks abstraction. See [Tasks](./abstractions/tasks.md).
+[Plane](https://github.com/makeplane/plane) and [Glideship](https://github.com/mickyarun/glideship) inspire Tasks & Project Management. Linear API ticket pull is the proposed first Tasks adapter. JIRA and similar tools stay later adapter candidates. Later borrowing of Plane code or UI stays open in [OD-18](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). See [RFC 0007](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0007-ai-biz-tasks-linear-plane.md). Callers still talk to the Tasks abstraction. See [Tasks](./abstractions/tasks.md).
 
 ## Docs references
 
