@@ -12,7 +12,9 @@ Macro inspiration: [Macro Tasks](https://docs.macro.com/product/tasks). Conversa
 
 [Plane](https://github.com/makeplane/plane) is the project-management inspiration. [Glideship](https://github.com/mickyarun/glideship) is the AI-native project-management inspiration. Callers still talk to the Tasks abstraction.
 
-Tasks are part of the AI Biz aggregator. Linear, JIRA, and similar tools sit behind this abstraction when adapters land.
+A 2026-12-30 local run of Plane Community Edition found that Plane's Linear importer is not on that edition. Linear API ticket pull is the proposed first Tasks adapter. Later borrowing of Plane code or UI stays [OD-18](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). See [RFC 0007](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0007-ai-biz-tasks-linear-plane.md).
+
+Tasks are part of the AI Biz aggregator. Linear sits behind this abstraction as the first adapter. JIRA and similar tools stay later adapter candidates.
 
 ## Surfaces
 
@@ -21,4 +23,8 @@ Tasks are part of the AI Biz aggregator. Linear, JIRA, and similar tools sit beh
 
 ## Adapters
 
-Adapter inventory is later work. Named tools stay in nested folders behind this abstraction. Linear and JIRA are later adapter candidates.
+| Adapter | Role |
+| --- | --- |
+| [`linear/`](linear/README.md) | First adapter. Linear API ticket pull |
+
+JIRA and similar trackers stay later adapter candidates.

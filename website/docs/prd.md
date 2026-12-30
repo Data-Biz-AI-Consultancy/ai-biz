@@ -9,7 +9,7 @@ title: PRD
 **Status:** Product docs locked to the grouped workspace map. Runtime implementation has not started.  
 **Last updated:** 2026-12-30
 
-Org architecture: [codice](https://github.com/Data-Biz-AI-Consultancy/codice). Product decision: [ADR 0008](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0008-ai-biz-workspace-product.md). Structure: [ADR 0012](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0012-ai-biz-product-structure.md). USP: [ADR 0013](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0013-ai-biz-aggregator-usp.md). Cloud Drive: [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md). Proposal: [RFC 0002](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0002-ai-biz-workspace.md), [RFC 0003](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0003-ai-biz-product-structure.md), [RFC 0004](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0004-ai-biz-aggregator-usp.md), and [RFC 0005](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0005-opencloud-cloud-drive.md). CGE split: [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md).
+Org architecture: [codice](https://github.com/Data-Biz-AI-Consultancy/codice). Product decision: [ADR 0008](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0008-ai-biz-workspace-product.md). Structure: [ADR 0012](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0012-ai-biz-product-structure.md). USP: [ADR 0013](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0013-ai-biz-aggregator-usp.md). Cloud Drive: [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md). Proposal: [RFC 0002](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0002-ai-biz-workspace.md), [RFC 0003](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0003-ai-biz-product-structure.md), [RFC 0004](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0004-ai-biz-aggregator-usp.md), [RFC 0005](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0005-opencloud-cloud-drive.md), and [RFC 0007](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0007-ai-biz-tasks-linear-plane.md). CGE split: [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md).
 
 Canonical ICP and USP: [who it is for](./icp.md), [why AI Biz](./usp.md). Delivery order: [roadmap](./roadmap.md). Structure: [architecture](./architecture.md).
 
@@ -200,7 +200,7 @@ See [Newsletters](./abstractions/newsletters.md).
 
 - **Mail client, Calendar client, CRM, Data & Analytics, Marketing Content**
 - **Docs:** Notion-like, under Tasks & Project Management. Reference: [Baalda](https://github.com/naveedharri/baalda). Further references: [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) and [AFFiNE](https://github.com/toeverything/AFFiNE). Notion, Confluence, and similar tools sit behind the Docs abstraction when adapters land. The Cloud Drive is OpenCloud. Document and office editor solutions stay later. See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md)
-- **Tasks:** Linear/JIRA-like, under Tasks & Project Management. Inspiration: [Plane](https://github.com/makeplane/plane) and [Glideship](https://github.com/mickyarun/glideship). Linear, JIRA, and similar tools sit behind the Tasks abstraction when adapters land
+- **Tasks:** Linear/JIRA-like, under Tasks & Project Management. Inspiration: [Plane](https://github.com/makeplane/plane) and [Glideship](https://github.com/mickyarun/glideship). Linear API ticket pull is the proposed first adapter. JIRA and similar tools stay later adapter candidates. Later borrowing of Plane code or UI stays [OD-18](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). See [RFC 0007](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0007-ai-biz-tasks-linear-plane.md)
 - **Messages client:** DMs and channels under Comms. Adapter inventory stays later, including WhatsApp, Telegram, Slack, and similar networks. Operator UI is required
 - **Finance:** NoCFO REST API and MCP as the first adapter. Field mapping is later work
 - **HR:** still TBD
@@ -243,6 +243,7 @@ Still open in codice:
 - **OD-10:** Proton Mail Bridge placement for the Hetzner instance
 - **OD-12:** whether Comms writes CRM Leads
 - **OD-17:** later InShort use of Horizon. Horizon is a reference
+- **OD-18:** later AI Biz Tasks use of Plane. Linear API ticket pull is the proposed first adapter. Plane stays a reference
 
 Later product work: adapter inventory beyond the first personal adapters, Messages client network inventory, NoCFO field mapping, HR design, and later CGE channel adapters. Closed [OD-13](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md): Messages client joins Comms.
 

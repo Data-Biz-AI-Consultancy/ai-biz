@@ -32,7 +32,7 @@ Calendar client covers scheduled meetings as calendar events. MeetingMinds is at
 | Folder | Abstraction | Status | First adapters |
 | --- | --- | --- | --- |
 | [`projects/docs/`](projects/docs/README.md) | Notion-like documentation. Baalda reference, with AppFlowy and AFFiNE | LATER placeholder | TBD |
-| [`projects/tasks/`](projects/tasks/README.md) | Linear/JIRA-like project management. Plane and Glideship inspiration | LATER placeholder | TBD |
+| [`projects/tasks/`](projects/tasks/README.md) | Linear/JIRA-like project management. Plane and Glideship inspiration | LATER placeholder | [`linear`](projects/tasks/linear/README.md) |
 
 ## Marketing
 

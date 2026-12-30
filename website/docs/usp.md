@@ -21,7 +21,7 @@ Mail client is mail. Messages client is DMs. Calendar client is calendar. Docs a
 
 That rule is the product. Macro keeps a unified workspace. AI Biz keeps that shape and adds a stricter rule: the abstraction is the highest-level concept. Adapters sit behind it.
 
-Linear, JIRA, Confluence, Notion, WhatsApp, Telegram, and Slack are adapters behind Tasks, Docs, and Messages client. Adapter inventory for those blocks stays later work.
+Linear, JIRA, Confluence, Notion, WhatsApp, Telegram, and Slack are adapters behind Tasks, Docs, and Messages client. Linear API ticket pull is the proposed first Tasks adapter. Adapter inventory beyond that first Tasks adapter stays later work.
 
 ## Open standards first
 
