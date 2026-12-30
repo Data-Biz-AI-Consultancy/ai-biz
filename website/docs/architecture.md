@@ -5,7 +5,7 @@ title: Architecture
 
 # Architecture
 
-AI Biz is a Product. Org architecture lives in [codice](https://github.com/Data-Biz-AI-Consultancy/codice). The grouped map is [ADR 0012](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0012-ai-biz-product-structure.md). The aggregator USP is [ADR 0013](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0013-ai-biz-aggregator-usp.md).
+AI Biz is a Product. Org architecture lives in [codice](https://github.com/Data-Biz-AI-Consultancy/codice). The grouped map is [ADR 0012](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0012-ai-biz-product-structure.md). The aggregator USP is [ADR 0013](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0013-ai-biz-aggregator-usp.md). The Cloud Drive is [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md).
 
 ## Thesis
 
@@ -65,11 +65,15 @@ NEXT is [Newsletters](./abstractions/newsletters.md) through InShort. Mail clien
 
 ## Docs references
 
-[Baalda](https://github.com/naveedharri/baalda) is the Docs Notion-alternative reference. [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) and [AFFiNE](https://github.com/toeverything/AFFiNE) stay as further references. Notion, Confluence, and similar tools sit behind the Docs abstraction when adapters land. Callers still talk to the Docs abstraction. See [Docs](./abstractions/docs.md).
+[Baalda](https://github.com/naveedharri/baalda) is the Docs Notion-alternative reference. [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) and [AFFiNE](https://github.com/toeverything/AFFiNE) stay as further references. Notion, Confluence, and similar tools sit behind the Docs abstraction when adapters land. Callers still talk to the Docs abstraction. See [Docs](./abstractions/docs.md). Document and office editor solutions stay later.
 
 ## Packaging study
 
 [Nextcloud All-in-One](https://github.com/nextcloud/all-in-one#architecture-overview) treats a workplace suite as one installable system: control plane, core stack, optional services, community add-ons, one public domain. AI Biz studies that shape. Macro stays the workspace-map inspiration. The locked deploy model stays unchanged.
+
+## Cloud Drive
+
+[OpenCloud](https://github.com/opencloud-eu/opencloud) is the Cloud Drive. Files stay files. Document and office editor solutions stay later. Host and deploy ownership stay [OD-15](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). The editor choice stays [OD-16](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md). The AI Biz product map is unchanged. Docs stay LATER. This note does not deploy OpenCloud.
 
 ## Deploy
 

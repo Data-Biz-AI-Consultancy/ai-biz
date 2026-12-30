@@ -7,9 +7,9 @@ title: PRD
 
 **Version:** 0.2  
 **Status:** Product docs locked to the grouped workspace map. Runtime implementation has not started.  
-**Last updated:** 2026-12-28
+**Last updated:** 2026-12-30
 
-Org architecture: [codice](https://github.com/Data-Biz-AI-Consultancy/codice). Product decision: [ADR 0008](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0008-ai-biz-workspace-product.md). Structure: [ADR 0012](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0012-ai-biz-product-structure.md). USP: [ADR 0013](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0013-ai-biz-aggregator-usp.md). Proposal: [RFC 0002](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0002-ai-biz-workspace.md), [RFC 0003](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0003-ai-biz-product-structure.md), and [RFC 0004](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0004-ai-biz-aggregator-usp.md). CGE split: [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md).
+Org architecture: [codice](https://github.com/Data-Biz-AI-Consultancy/codice). Product decision: [ADR 0008](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0008-ai-biz-workspace-product.md). Structure: [ADR 0012](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0012-ai-biz-product-structure.md). USP: [ADR 0013](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0013-ai-biz-aggregator-usp.md). Cloud Drive: [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md). Proposal: [RFC 0002](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0002-ai-biz-workspace.md), [RFC 0003](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0003-ai-biz-product-structure.md), [RFC 0004](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0004-ai-biz-aggregator-usp.md), and [RFC 0005](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/rfc/0005-opencloud-cloud-drive.md). CGE split: [ADR 0011](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0011-cge-to-ai-biz-marketing.md).
 
 Canonical ICP and USP: [who it is for](./icp.md), [why AI Biz](./usp.md). Delivery order: [roadmap](./roadmap.md). Structure: [architecture](./architecture.md).
 
@@ -21,7 +21,7 @@ Canonical ICP and USP: [who it is for](./icp.md), [why AI Biz](./usp.md). Delive
 
 The product is the AI-native aggregator for the business day. A human operator first. Agents help. The operator-facing map is Comms, Tasks & Project Management, Marketing, CRM, and Data & Analytics. Callers talk to domain abstractions. Adapters implement those abstractions against one provider or satellite product. See [ADR 0013](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0013-ai-biz-aggregator-usp.md).
 
-AI Biz is a greenfield build inspired by [Macro](https://macro.com/). It does not fork Macro. [Nextcloud All-in-One](https://github.com/nextcloud/all-in-one#architecture-overview) is a packaging study. Locked Data Biz split stays: products publish images, the personal instance deploys pinned releases, satellites stay in their own repos.
+AI Biz is a greenfield build inspired by [Macro](https://macro.com/). It does not fork Macro. [Nextcloud All-in-One](https://github.com/nextcloud/all-in-one#architecture-overview) is a packaging study. Locked Data Biz split stays: products publish images, the personal instance deploys pinned releases, satellites stay in their own repos. The Cloud Drive is [OpenCloud](https://github.com/opencloud-eu/opencloud). Document and office editor solutions stay later. See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md).
 
 ### Vision
 
@@ -198,7 +198,7 @@ See [Newsletters](./abstractions/newsletters.md).
 **LATER.** Implementation waits until the owner asks.
 
 - **Mail client, Calendar client, CRM, Data & Analytics, Marketing Content**
-- **Docs:** Notion-like, under Tasks & Project Management. Reference: [Baalda](https://github.com/naveedharri/baalda). Further references: [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) and [AFFiNE](https://github.com/toeverything/AFFiNE). Notion, Confluence, and similar tools sit behind the Docs abstraction when adapters land
+- **Docs:** Notion-like, under Tasks & Project Management. Reference: [Baalda](https://github.com/naveedharri/baalda). Further references: [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) and [AFFiNE](https://github.com/toeverything/AFFiNE). Notion, Confluence, and similar tools sit behind the Docs abstraction when adapters land. The Cloud Drive is OpenCloud. Document and office editor solutions stay later. See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md)
 - **Tasks:** Linear/JIRA-like, under Tasks & Project Management. Inspiration: [Plane](https://github.com/makeplane/plane) and [Glideship](https://github.com/mickyarun/glideship). Linear, JIRA, and similar tools sit behind the Tasks abstraction when adapters land
 - **Messages client:** DMs and channels under Comms. Adapter inventory stays later, including WhatsApp, Telegram, Slack, and similar networks. Operator UI is required
 - **Finance:** NoCFO REST API and MCP as the first adapter. Field mapping is later work
