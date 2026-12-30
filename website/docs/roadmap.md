@@ -27,7 +27,7 @@ No planned item is in active implementation. The current product is the shipped 
 
 These are the next planned ships. They are not live.
 
-- **Newsletters** through [InShort](https://github.com/Data-Biz-AI-Consultancy/InShort), under Marketing. HTTP/OpenAPI and MCP talk to Newsletters. InShort stays a satellite product.
+- **Newsletters** through [InShort](https://github.com/Data-Biz-AI-Consultancy/InShort), under Marketing. HTTP/OpenAPI and MCP talk to Newsletters. InShort stays a satellite product. [Horizon](https://github.com/Thysrael/Horizon) is an InShort reference. Later borrowing stays open.
 
 ## LATER
 

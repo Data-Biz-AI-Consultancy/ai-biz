@@ -47,6 +47,10 @@ These blocks stay on the architecture map. Delivery order puts them in LATER.
 
 NEXT is [Newsletters](./abstractions/newsletters.md) through InShort. Mail client, Calendar client, CRM, Data, Marketing Content, [Docs](./abstractions/docs.md), [Tasks](./abstractions/tasks.md), [Messages client](./abstractions/messages.md), [Finance](./abstractions/finance.md), and [HR](./abstractions/hr.md) wait in LATER.
 
+## Newsletters study
+
+[Horizon](https://github.com/Thysrael/Horizon) is an InShort reference. InShort stays the first Newsletters adapter and a satellite product. Later borrowing of Horizon patterns stays open in [OD-17](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). Callers still talk to the Newsletters abstraction. See [Newsletters](./abstractions/newsletters.md).
+
 ## Mail client studies
 
 [OpenWren](https://github.com/VinceGHER/openwren) is the Mail client UI study. [Godwit](https://github.com/godwit-email/godwit) is the Mail client AI-native study. Callers still talk to the Mail client abstraction. Comms requires an operator UI. See [Mail client](./abstractions/email.md).
