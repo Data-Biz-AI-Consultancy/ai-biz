@@ -9,7 +9,7 @@ This changelog looks back. The [roadmap](./roadmap.md) looks forward.
 
 ## 2026-12-30
 
-- Recorded Horizon as an InShort reference. InShort stays the Newsletters adapter. Later borrowing stays open
+- Recorded Horizon as the InShort product-direction study. InShort stays the Newsletters adapter. Implementation base stays open
 - Recorded OpenCloud as the Cloud Drive. See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md)
 - Left document and office editor solutions later
 - Left OpenCloud host and deploy ownership open

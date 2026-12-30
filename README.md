@@ -19,7 +19,7 @@ The Cloud Drive is [OpenCloud](https://github.com/opencloud-eu/opencloud). Docum
 
 Operator JSON, personas, brand prompts, CRM lead prompts, and almost all non-markdown stay private. Reusable public product documentation lives here as markdown. The repository is public. A LICENSE is still required ([OD-3](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md)). The public CGE product surface lives under [Marketing Content](src/marketing/cge/README.md). Private CGE runtime stays private.
 
-Examples: [`src/comms/email/gmail`](src/comms/email/gmail/README.md), [`src/marketing/newsletters/InShort`](src/marketing/newsletters/InShort/README.md). Newsletters stay on InShort. [Horizon](https://github.com/Thysrael/Horizon) is an InShort reference.
+Examples: [`src/comms/email/gmail`](src/comms/email/gmail/README.md), [`src/marketing/newsletters/InShort`](src/marketing/newsletters/InShort/README.md). Newsletters stay on InShort. [Horizon](https://github.com/Thysrael/Horizon) is the InShort product-direction study.
 
 ## Product docs
 

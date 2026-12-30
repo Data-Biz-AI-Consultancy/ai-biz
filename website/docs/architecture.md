@@ -49,7 +49,7 @@ NEXT is [Newsletters](./abstractions/newsletters.md) through InShort. Mail clien
 
 ## Newsletters study
 
-[Horizon](https://github.com/Thysrael/Horizon) is an InShort reference. InShort stays the first Newsletters adapter and a satellite product. Later borrowing of Horizon patterns stays open in [OD-17](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). Callers still talk to the Newsletters abstraction. See [Newsletters](./abstractions/newsletters.md).
+[Horizon](https://github.com/Thysrael/Horizon) is the InShort product-direction study. InShort stays the first Newsletters adapter and a satellite product. A Horizon fork or Horizon-based rebuild stays open in [OD-17](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). Callers still talk to the Newsletters abstraction. See [Newsletters](./abstractions/newsletters.md).
 
 ## Mail client studies
 
