@@ -7,6 +7,13 @@ title: Changelog
 
 This changelog looks back. The [roadmap](./roadmap.md) looks forward.
 
+## 2027-01-01
+
+- Recorded OpenPencil as the diagram and whiteboard tool. See [ADR 0015](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0015-openpencil-diagram-boards.md)
+- Left document and office editor solutions later
+- Left OpenPencil Hetzner hostname, reverse proxy, image pin, and backup open
+- Kept the AI Biz product map unchanged. Docs stay LATER
+
 ## 2026-12-30
 
 - Recorded Linear API ticket pull as the proposed first Tasks adapter. Plane stays a project-management reference. Later borrowing of Plane code or UI stays open

@@ -79,6 +79,10 @@ NEXT is [Newsletters](./abstractions/newsletters.md) through InShort. Mail clien
 
 [OpenCloud](https://github.com/opencloud-eu/opencloud) is the Cloud Drive. Files stay files. Document and office editor solutions stay later. Host and deploy ownership stay [OD-15](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). The editor choice stays [OD-16](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md). The AI Biz product map is unchanged. Docs stay LATER. This note does not deploy OpenCloud.
 
+## Diagrams and boards
+
+[OpenPencil](https://github.com/open-pencil/open-pencil) is the diagram and whiteboard tool. The working use case is FigJam-style Boards: draw diagrams and show them to people. Document and office editor solutions stay later. See [OD-16](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). Hetzner hostname, reverse proxy, image pin, and backup stay [OD-19](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/open-decisions.md). See [ADR 0015](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0015-openpencil-diagram-boards.md). The AI Biz product map is unchanged. Docs stay LATER. This note does not deploy OpenPencil.
+
 ## Deploy
 
 The product repository publishes images. It does not deploy itself. The personal instance is deployed from a pinned `:vX.Y.Z` image. Follow the [CI/CD contract](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/ci-cd-contract.md). Runtime scaffold waits in LATER on the [roadmap](./roadmap.md).
