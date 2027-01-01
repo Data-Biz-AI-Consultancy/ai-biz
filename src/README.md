@@ -70,7 +70,7 @@ CDB centralizes client info. Whether Comms writes Leads stays [OD-12](https://gi
 
 [Nextcloud All-in-One](https://github.com/nextcloud/all-in-one#architecture-overview) is a packaging blueprint: a control plane, a core stack that comes up together, optional built-in services, and community add-ons behind one domain. AI Biz studies that suite shape. CDB, DAPP, and InShort stay satellite products consumed through adapters. The distinctive bet is to make an integrated service suite AI-native, with HTTP/OpenAPI and MCP on every block.
 
-The Cloud Drive is [OpenCloud](https://github.com/opencloud-eu/opencloud). Document and office editor solutions stay later. See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md). Docs stay the later Notion-like block on this map.
+The Cloud Drive is [OpenCloud](https://github.com/opencloud-eu/opencloud). Document and office editor solutions stay later. See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md). Diagrams and boards are [OpenPencil](https://github.com/open-pencil/open-pencil). See [ADR 0015](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0015-openpencil-diagram-boards.md). Docs stay the later Notion-like block on this map.
 
 ## Boundaries
 

@@ -45,7 +45,7 @@ Every block exposes HTTP/OpenAPI and MCP. The human operator is the product user
 
 Nextcloud All-in-One is a packaging study: control plane, core stack, optional services, add-ons, one domain. AI Biz studies that suite shape. Product repos still publish images. The personal instance still deploys pinned releases.
 
-The Cloud Drive is [OpenCloud](https://github.com/opencloud-eu/opencloud). Document and office editor solutions stay later. See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md).
+The Cloud Drive is [OpenCloud](https://github.com/opencloud-eu/opencloud). Document and office editor solutions stay later. See [ADR 0014](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0014-opencloud-cloud-drive.md). Diagrams and boards are [OpenPencil](https://github.com/open-pencil/open-pencil). See [ADR 0015](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0015-openpencil-diagram-boards.md).
 
 ## Against Macro
 
